@@ -1,0 +1,29 @@
+{
+  "note": "Companion configuration description only; actual settings passed to CLI.",
+  "source_manuscript": {
+    "title": "Interpretable Deep Learning for Symptom-Based Lung Cancer Prediction Using a 1D CNN Framework",
+    "dataset_url": "https://www.kaggle.com/datasets/jillanisofttech/lung-cancer-detection",
+    "reported_raw_rows": 309,
+    "reported_balanced_rows": 540,
+    "reported_split": "80/20",
+    "reported_dropout": 0.2
+  },
+  "companion": {
+    "semantic_target": {"NO": 0, "YES": 1},
+    "features": 15,
+    "widths": [128,128,256,256,512,256],
+    "dense": [256,128,64,2],
+    "trainable_parameters": 1241794,
+    "split_seed": 42,
+    "test_fraction": 0.2,
+    "validation_fraction_of_development": 0.2,
+    "seeds": [42,43,44,45,46],
+    "max_epochs": 100,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 12,
+    "bootstrap_repeats": 300,
+    "permutations": 10,
+    "threshold": 0.5
+  }
+}

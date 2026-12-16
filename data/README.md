@@ -1,0 +1,13 @@
+# Local dataset setup
+
+Dataset cited in sections 3.2 and declarations of the source manuscript:
+https://www.kaggle.com/datasets/jillanisofttech/lung-cancer-detection
+
+1. Download the cited dataset manually or using the authorized Kaggle CLI in a connected environment, if licensing permits. The Kaggle listing was reachable but page details and file bytes were not accessible during preparation. Verify the current dataset version, exact file name, license and original data dictionary. Do not upload credentials to a repository.
+2. Store the local CSV privately, e.g. data/survey lung cancer.csv. Do not commit the data by default. Record source URL/version/download date, license, known limitations, SHA-256 and any cleaning steps. The workflow hashes input bytes and counts labels.
+3. Inspect label strings; the manuscript calls 270 rows NO and 39 YES, while secondary descriptions of the common survey CSV report 270 YES and 39 NO. Example: https://github.com/asyatanrivere/Lung-Cancer-Risk-Analysis-and-Prediction (secondary, not the primary source). The companion uses NO=0 and YES=1 regardless of counts, and resamples whichever fitting class is smaller.
+4. Expected headers are in schema.csv, only a header (not fabricated patient rows). The software accepts spaces, underscores and trailing whitespace in headers. AGE numeric 0–120, GENDER F/M, 13 symptom/behavior columns raw 1/2, LUNG_CANCER literal YES/NO. Verify 1=No and 2=Yes source documentation. Preencoded 0/1 files are not accepted to avoid ambiguous mapping; convert explicitly upstream only after confirming provenance.
+5. The code collapses exact feature+outcome duplicates before making a stratified split, rejects conflicting outcomes on identical profiles, checks both classes have at least 10 unique rows, and fails on missing/invalid inputs. Deduplication is conservative without patient IDs; it cannot establish person-level independence. Do not arbitrarily discard conflicting outcomes; investigate or use a grouped protocol. No personal identifiers accepted. Dataset and derived row-level outputs remain local.
+6. Fit scaling on original fitting rows only. Resample fitting rows only. Validation and test prevalence remain unchanged. This differs deliberately from the paper's apparent full-cohort upsampling (309 to 540); the number of unique records does not increase through duplication.
+
+No actual survey records were obtained or analyzed during preparation. The built-in synthetic fixture generates arbitrary variables for code tests; its labels are artificial and its scores must never be promoted as actual clinical or research results.

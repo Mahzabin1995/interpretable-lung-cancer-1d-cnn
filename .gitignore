@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+wheelhouse/
+runs/
+data/*
+!data/README.md
+!data/schema.csv
+*.npz
+*.pkl
+*.joblib
+.env*
+*.pem
+*.key
+.coverage
+htmlcov/

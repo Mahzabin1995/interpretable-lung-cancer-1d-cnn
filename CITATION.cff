@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite the source manuscript and this independent implementation separately; verify the exact preprint version before citing."
+title: "Interpretable 1D CNN for Symptom-Based Lung Cancer Prediction — independent companion"
+type: software
+authors:
+  - name: "Independent research companion contributors"
+preferred-citation:
+  type: unpublished
+  title: "Interpretable Deep Learning for Symptom-Based Lung Cancer Prediction Using a 1D CNN Framework"
+  authors:
+    - family-names: Siyam
+      given-names: Omar Faruque
+    - family-names: Arman
+      given-names: Shajedul Hasan
+    - family-names: Rahman
+      given-names: Mahzabin Binte
+    - family-names: Asha
+      given-names: Jarin Sultana
+    - family-names: Rudro
+      given-names: Md. Faishal Ahmed
+    - family-names: Yasin
+      given-names: Mohammad
+    - family-names: Rahman
+      given-names: Afiah
+  year: 2025
+  notes: "Supplied manuscript; coauthor lists Zenodo preprint 2025. Exact version and DOI landing metadata not retrieved."
